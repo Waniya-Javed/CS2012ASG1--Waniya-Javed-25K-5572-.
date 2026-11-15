@@ -1,1 +1,2 @@
-# CS2012ASG1--Waniya-Javed-25K-5572-.
+# FinPayApp
+Course CS2012 IOOP- Assignment 01_ Related Files
